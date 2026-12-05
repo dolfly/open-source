@@ -1,0 +1,1 @@
+Flat 3D retro, white bg, matte, muted colors. 40yo dad, short black hair, light-blue tee with white-black-white ribbed trim, grey pants, stands beside a tall wooden board split into three columns, taps the middle column with a pointer; left column a green check card, middle a red pause card, right a small yellow bulb. Calm face, lots of white space, no text.

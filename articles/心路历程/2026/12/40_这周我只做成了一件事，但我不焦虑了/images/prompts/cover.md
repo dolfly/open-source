@@ -1,0 +1,1 @@
+Flat 3D retro, white bg, matte, muted colors. 40yo dad, short black hair, light-blue tee, grey pants, sits on floor writing in a notebook; 4yo son, curly black hair, cream tee, shorts, ties his shoelace beside him. Both on the right side, left half empty white space.

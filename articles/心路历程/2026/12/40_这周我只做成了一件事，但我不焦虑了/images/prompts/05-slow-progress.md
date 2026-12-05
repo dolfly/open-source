@@ -1,0 +1,1 @@
+Flat 3D retro, white bg, matte, muted colors. 40yo dad, short black hair, light-blue tee, grey pants, kneels beside his 4yo son, curly black hair, cream tee, shorts, who proudly holds up one shoe with a crooked lace bow.

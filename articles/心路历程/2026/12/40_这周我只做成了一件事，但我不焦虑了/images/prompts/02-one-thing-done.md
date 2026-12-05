@@ -1,0 +1,1 @@
+Flat 3D retro, white bg, matte, muted colors. Wide 16:9 landscape composition. 40yo dad, short black hair, light-blue tee with ribbed trim, grey pants, full body, stands holding one document folder with a green check stamp.
