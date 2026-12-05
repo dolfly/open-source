@@ -1,0 +1,1 @@
+Flat 3D retro, white bg, matte, muted colors. 40yo dad, short black hair, light-blue tee with white-black-white ribbed trim; 4yo son, curly black hair, cream tee, shorts; both sit on floor, boy holds up a small lego house to dad, phone in a far basket.

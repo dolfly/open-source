@@ -1,0 +1,1 @@
+Flat 3D retro, white bg, matte, muted colors. 40yo man, short straight black hair, no mustache, light-blue tee with white-black-white ribbed trim, grey pants, sits by a low table at night, lego house on table, phone face down far away, warm lamp.
